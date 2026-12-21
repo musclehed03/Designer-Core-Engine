@@ -2,25 +2,25 @@
 
 [github.com/musclehed03](https://github.com/musclehed03) · [dollhousedeviants.com](https://dollhousedeviants.com)
 
-# Designer Core-Engine
+# Designer Core-Engine™
 
 The combined Dollhouse Deviants audio engine: **brain + hands in one
 dependency**, for projects that want the whole engine.
 
-- **[Deviant NomosLock Engine](https://github.com/musclehed03/Deviant-NomosLock)** —
+- **[Deviant NomosLock™ Engine](https://github.com/musclehed03/Deviant-NomosLock)** —
   the brain. Spectrum, loudness and true-quality measurement (including
   fake-lossless detection), BPM and song clock, musical key, auto-EQ
   curves, DJ mix plans. It thinks, measures, and plans.
-- **[Deviant Multimedia Engine](https://github.com/musclehed03/Deviant-Multimedia-Engine)** —
+- **[Deviant Multimedia Engine™](https://github.com/musclehed03/Deviant-Multimedia-Engine)** —
   the hands. EQ/gain application, crossfade and tempo execution,
-  resampling, PipeWire output on Linux (Android backend next). It executes
-  the plan, precisely.
+  resampling, PipeWire output on Linux (Android backend next). It executes the plan,
+  precisely.
 
 The Designer plans; every hand afterward executes her plan.
 
 ## This repo is assembly only
 
-No feature development happens here. Each Designer Core-Engine release
+No feature development happens here. Each Designer Core-Engine™ release
 **pins verified heads of both halves**, wires them together, and ships
 under one version number. The combined repo never forks the halves' code —
 that is what prevents drift.
