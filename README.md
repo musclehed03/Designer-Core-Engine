@@ -46,10 +46,13 @@ the release does not ship.
 
 ## Status
 
-**Pre-assembly (2026-12-21).** This repo is scaffolded and ready; the
-first assembly happens when Lumi-Core declares its v1 surface frozen.
-The Multimedia Engine side is ready (Build 5 complete). Nothing here is
-a release yet, and no version has been tagged.
+**First assembly complete (2026-12-21) — untagged.** Both halves are
+pinned at exact verified revisions (see [PINS.md](PINS.md)): Lumi-Core
+Engine v1.0.0 (frozen, calibration included) and the Deviant Multimedia
+Engine at its gate-2 proof-loop head. The proof loop runs green in this
+repo: the brain verifies the hands' applied EQ, and rejects the same
+claim on a flat control. Crate version 0.1.0. No tag and no release yet
+— tagging is a separate decision.
 
 ## License
 
