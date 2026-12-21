@@ -13,8 +13,8 @@ dependency**, for projects that want the whole engine.
   curves, DJ mix plans. It thinks, measures, and plans.
 - **[Deviant Multimedia Engine](https://github.com/musclehed03/Deviant-Multimedia-Engine)** —
   the hands. EQ/gain application, crossfade and tempo execution,
-  resampling, PipeWire output on Linux and Android. It executes the plan,
-  precisely.
+  resampling, PipeWire output on Linux (Android backend next). It executes
+  the plan, precisely.
 
 The Designer plans; every hand afterward executes her plan.
 
