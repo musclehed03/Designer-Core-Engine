@@ -7,8 +7,8 @@ there, and only then does the pin here move.
 
 ## Assembly gate — all three must hold before the first assembly
 
-1. **Lumi-Core v1 freeze.** Lumi-Core declares its v1 surface frozen
-   (accuracy sequence complete, freeze tag cut in the Lumi-Core repo).
+1. **Deviant NomosLock v1 freeze.** Deviant NomosLock declares its v1 surface frozen
+   (accuracy sequence complete, freeze tag cut in the Deviant NomosLock repo).
 2. **Proof loop green.** The Deviant Multimedia Engine's proof loop
    runs green against the frozen brain.
 3. **End-to-end verify test passes.** Brain plans → hands execute →
@@ -45,6 +45,6 @@ there, and only then does the pin here move.
 
 ## What never lives here
 
-- Feature code for the brain (home: Lumi-Core Engine)
+- Feature code for the brain (home: Deviant NomosLock Engine)
 - Feature code for the hands (home: Deviant Multimedia Engine)
 - A third copy of anything from either half

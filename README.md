@@ -7,7 +7,7 @@
 The combined Dollhouse Deviants audio engine: **brain + hands in one
 dependency**, for projects that want the whole engine.
 
-- **[Lumi-Core Engine](https://github.com/musclehed03/Lumi-Core-Engine)** —
+- **[Deviant NomosLock Engine](https://github.com/musclehed03/Deviant-NomosLock)** —
   the brain. Spectrum, loudness and true-quality measurement (including
   fake-lossless detection), BPM and song clock, musical key, auto-EQ
   curves, DJ mix plans. It thinks, measures, and plans.
@@ -29,7 +29,7 @@ that is what prevents drift.
 - Dependency flows one way, forever: this repo depends on both halves;
   the halves never depend on this repo.
 - Both halves stay separate and alive. Projects that need only the brain
-  take Lumi-Core; projects that need only the hands take the Deviant
+  take Deviant NomosLock; projects that need only the hands take the Deviant
   Multimedia Engine; projects that need both take this.
 
 The full contract is in
@@ -39,15 +39,15 @@ Current pins are in [PINS.md](PINS.md).
 
 ## The proof loop
 
-The combined product carries its own verification: Lumi-Core measures,
-the Multimedia Engine acts, Lumi-Core measures again and verifies the
+The combined product carries its own verification: Deviant NomosLock measures,
+the Multimedia Engine acts, Deviant NomosLock measures again and verifies the
 action matched intent. If the loop cannot prove the change happened,
 the release does not ship.
 
 ## Status
 
 **First assembly complete (2026-12-21) — untagged.** Both halves are
-pinned at exact verified revisions (see [PINS.md](PINS.md)): Lumi-Core
+pinned at exact verified revisions (see [PINS.md](PINS.md)): Deviant NomosLock
 Engine v1.0.0 (frozen, calibration included) and the Deviant Multimedia
 Engine at its gate-2 proof-loop head. The proof loop runs green in this
 repo: the brain verifies the hands' applied EQ, and rejects the same
@@ -58,7 +58,7 @@ claim on a flat control. Crate version 0.1.0. No tag and no release yet
 
 GPL-3.0-only — see [LICENSE](LICENSE). The combination includes the
 GPL-3.0 Deviant Multimedia Engine, so the combined product ships under
-GPL-3.0 overall. Lumi-Core on its own remains MIT OR Apache-2.0 in its
+GPL-3.0 overall. Deviant NomosLock on its own remains MIT OR Apache-2.0 in its
 own repo; that is unchanged by this joining.
 
 ---

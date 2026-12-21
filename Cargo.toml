@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.87"
 license = "GPL-3.0-only"
-description = "Designer Core-Engine: Lumi-Core Engine (brain) + Deviant Multimedia Engine (hands), assembled from pinned verified heads. Assembly only — no feature development in this repo."
+description = "Designer Core-Engine: Deviant NomosLock Engine (brain) + Deviant Multimedia Engine (hands), assembled from pinned verified heads. Assembly only — no feature development in this repo."
 homepage = "https://dollhousedeviants.com"
 repository = "https://github.com/musclehed03/Designer-Core-Engine"
 
@@ -12,5 +12,5 @@ repository = "https://github.com/musclehed03/Designer-Core-Engine"
 # Moving a pin follows docs/ASSEMBLY.md: verified in its home repo first,
 # proof loop re-run here, PINS.md updated in the same commit.
 [dependencies]
-lumi-core = { git = "https://github.com/musclehed03/Lumi-Core-Engine", rev = "18d30d02eb6bf93d243086ce396b1029d1cb6763" }
+nomoslock = { git = "https://github.com/musclehed03/Deviant-NomosLock", rev = "bb8863b9d0eceaea0bff81cd9dd8cbfb2aa04778" }
 deviant-audio-engine = { git = "https://github.com/musclehed03/Deviant-Multimedia-Engine", rev = "1aacba3246f3a053a815edbd5ab534c28b2c58ed" }
