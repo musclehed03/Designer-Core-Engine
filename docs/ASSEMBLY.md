@@ -1,4 +1,4 @@
-# Assembly — how a Designer Core-Engine release is built
+# Assembly — how a Designer Core-Engine™ release is built
 
 This repo contains no feature development. An assembly is a release
 engineering act, not a coding act. If a step below needs new code in
@@ -7,9 +7,9 @@ there, and only then does the pin here move.
 
 ## Assembly gate — all three must hold before the first assembly
 
-1. **Deviant NomosLock v1 freeze.** Deviant NomosLock declares its v1 surface frozen
+1. **Deviant NomosLock™ v1 freeze.** Deviant NomosLock declares its v1 surface frozen
    (accuracy sequence complete, freeze tag cut in the Deviant NomosLock repo).
-2. **Proof loop green.** The Deviant Multimedia Engine's proof loop
+2. **Proof loop green.** The Deviant Multimedia Engine™'s proof loop
    runs green against the frozen brain.
 3. **End-to-end verify test passes.** Brain plans → hands execute →
    brain measures the result and verifies the quality change actually
